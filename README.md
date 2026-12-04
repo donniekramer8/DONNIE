@@ -11,7 +11,7 @@ H&E has already been imaged.
 
 ## Quick start: run the model on your own H&E
 
-The CODEX model predicts 30 CODEX immunofluorescence channels from an H&E image and writes them as a
+The CODEX model predicts [CODEX immunofluorescence channels](#4-output-channels) from an H&E image and writes them as a
 multi-channel OME-TIFF that opens in QuPath. No changes to `src/config.py` are needed.
 
 ### 1. Install
@@ -28,7 +28,14 @@ Reading `.ndpi` and `.svs` slides also needs the system libvips library (on Debi
 
 ### 2. Download the model weights
 
-Download `sep-22_pwu_all_codex.pth` from **[LINK TO WEIGHTS]** and put it in `checkpoints/`.
+Download `sep-22_pwu_all_codex.pth` from the
+[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/dkrame15_jh_edu/Documents/HEdeX_DONNIE_model_checkpoints?d=w2bebb24cda054d3d926a69f72125864b&csf=1&web=1&e=Rxl5Bx)
+and put it in `checkpoints/`:
+
+```bash
+mkdir -p checkpoints
+mv ~/Downloads/sep-22_pwu_all_codex.pth checkpoints/
+```
 
 ### 3. Run
 
@@ -56,8 +63,7 @@ types, scanners or staining protocols has not been tested.
 
 The output has 30 uint8 channels in the order below. The file doesn't store channel names, so QuPath shows
 them as "Channel 1" to "Channel 30" (channel 0 below is QuPath's Channel 1). The paper analyzes 22 of
-them; the 8 marked † are predicted but were not used in any analysis
-([why](#codex-channels-30-predicted-22-analyzed)).
+them; the 8 marked † are predicted but were not used in any analysis due to low abundance.
 
 | Ch | Marker | Ch | Marker | Ch | Marker |
 |---|---|---|---|---|---|
@@ -101,7 +107,7 @@ The imaging data are not included in this repository.
   - [CODEX channels: 30 predicted, 22 analyzed](#codex-channels-30-predicted-22-analyzed)
 - [Model checkpoints](#model-checkpoints)
 - [Experiment 1: pancreas, H&E-first vs. H&E-second](#experiment-1-pancreas-he-first-vs-he-second)
-- [Experiment 2: CODEX 30-plex melanoma TMA](#experiment-2-codex-30-plex-melanoma-tma)
+- [Experiment 2: CODEX melanoma TMA](#experiment-2-codex-melanoma-tma)
 - [Masked-channel training](#masked-channel-training)
 - [TCGA-SKCM](#tcga-skcm)
 - [Figure → notebook → CSV → plot script](#figure--notebook--csv--plot-script)
@@ -319,9 +325,9 @@ CHANNELS_TO_PREDICT = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 17, 18, 19, 21,
 
 ## Model checkpoints
 
-Trained weights are not stored in this repository; the CODEX model can be downloaded as described in the
-[Quick start](#2-download-the-model-weights). The scripts and notebooks refer to these checkpoints by file
-name:
+Trained weights are not stored in this repository; download them from the
+[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/dkrame15_jh_edu/Documents/HEdeX_DONNIE_model_checkpoints?d=w2bebb24cda054d3d926a69f72125864b&csf=1&web=1&e=Rxl5Bx)
+and put them in `checkpoints/`. The scripts and notebooks refer to these checkpoints by file name:
 
 | Checkpoint | Generator | Output channels | Used for |
 |---|---|---|---|
