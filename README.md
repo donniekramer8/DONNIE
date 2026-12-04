@@ -7,12 +7,14 @@ H&E has already been imaged.
 - **Want to run the model on your own H&E?** Start with the [Quick start](#quick-start-run-the-model-on-your-own-he).
 - **Reproducing the paper analyses?** See [Manuscript details](#manuscript-details).
 
+https://github.com/user-attachments/assets/365e0ede-de65-408f-90b8-c61c84f633fc
+
 ---
 
 ## Quick start: run the model on your own H&E
 
 The CODEX model predicts [CODEX immunofluorescence channels](#4-output-channels) from an H&E image and writes them as a
-multi-channel OME-TIFF that opens in QuPath. No changes to `src/config.py` are needed.
+multi-channel OME-TIFF that opens in QuPath. No changes to `src/config.py` are needed. Note: the trained CODEX model is meant to be used on meloma H&Es only and is not validated on any other tissue type.
 
 ### 1. Install
 
