@@ -29,7 +29,7 @@ Reading `.ndpi` and `.svs` slides also needs the system libvips library (on Debi
 ### 2. Download the model weights
 
 Download `sep-22_pwu_all_codex.pth` from the
-[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/dkrame15_jh_edu/Documents/HEdeX_DONNIE_model_checkpoints?d=w2bebb24cda054d3d926a69f72125864b&csf=1&web=1&e=Rxl5Bx)
+[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/dkrame15_jh_edu/IgBMsusrBdo9TZJqafchJYZLAamcxVkLKL2T8Fo7pfj95Ys?e=9gBy5U)
 and put it in `checkpoints/`:
 
 ```bash
@@ -326,7 +326,7 @@ CHANNELS_TO_PREDICT = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 17, 18, 19, 21,
 ## Model checkpoints
 
 Trained weights are not stored in this repository; download them from the
-[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/dkrame15_jh_edu/Documents/HEdeX_DONNIE_model_checkpoints?d=w2bebb24cda054d3d926a69f72125864b&csf=1&web=1&e=Rxl5Bx)
+[model checkpoints folder on OneDrive](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/dkrame15_jh_edu/IgBMsusrBdo9TZJqafchJYZLAamcxVkLKL2T8Fo7pfj95Ys?e=9gBy5U)
 and put them in `checkpoints/`. The scripts and notebooks refer to these checkpoints by file name:
 
 | Checkpoint | Generator | Output channels | Used for |
