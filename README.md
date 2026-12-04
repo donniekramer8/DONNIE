@@ -7,8 +7,7 @@ H&E has already been imaged.
 - **Want to run the model on your own H&E?** Start with the [Quick start](#quick-start-run-the-model-on-your-own-he).
 - **Reproducing the paper analyses?** See [Manuscript details](#manuscript-details).
 
-https://github.com/user-attachments/assets/365e0ede-de65-408f-90b8-c61c84f633fc
-
+https://github.com/user-attachments/assets/ba81ef29-4b76-4217-9d67-e925c544bf4d
 ---
 
 ## Quick start: run the model on your own H&E
