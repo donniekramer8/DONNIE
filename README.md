@@ -37,6 +37,8 @@ mkdir -p checkpoints
 mv ~/Downloads/sep-22_pwu_all_codex.pth checkpoints/
 ```
 
+The weights are for non-commercial research use only ([license](#license-and-citation)).
+
 ### 3. Run
 
 ```bash
@@ -653,6 +655,10 @@ will not reproduce the paper's weights exactly.
 
 ## License and citation
 
-**License:** [].
+**License:** the code and model weights are released under the
+[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+(CC BY-NC-ND 4.0); see [`LICENSE`](LICENSE). They may be used for non-commercial research with
+attribution. Commercial use and redistribution of modified versions are not permitted without permission
+from the authors.
 
 **Citation:** to be added on publication.
