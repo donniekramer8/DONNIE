@@ -8,6 +8,7 @@ H&E has already been imaged.
 - **Reproducing the paper analyses?** See [Manuscript details](#manuscript-details).
 
 https://github.com/user-attachments/assets/ba81ef29-4b76-4217-9d67-e925c544bf4d
+
 ---
 
 ## Quick start: run the model on your own H&E
