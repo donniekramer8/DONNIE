@@ -63,7 +63,7 @@ types, scanners or staining protocols has not been tested.
 
 The output has 30 uint8 channels in the order below. The file doesn't store channel names, so QuPath shows
 them as "Channel 1" to "Channel 30" (channel 0 below is QuPath's Channel 1). The paper analyzes 22 of
-them; the 8 marked † are predicted but were not used in any analysis due to low abundance.
+them; the 8 marked † are predicted but were not used in any analysis due to low abundance or abnormal staining quality.
 
 | Ch | Marker | Ch | Marker | Ch | Marker |
 |---|---|---|---|---|---|
@@ -294,7 +294,7 @@ Training and model settings are read from [`src/config.py`](src/config.py). Edit
 
 The CODEX panel has 30 markers, and the CODEX model in the paper predicts all 30. We analyze only the 22
 markers relevant to melanoma. The other eight (CD56, CD45, CD45RO, Glucagon, CD40, HLA-DR, TCF-1 and
-E-cadherin) are not used in any analysis due to low abundance. `CHANNELS_TO_PREDICT` in `src/config.py` defaults to the indices
+E-cadherin) are not used in any analysis due to low abundance or abnormal staining quality. `CHANNELS_TO_PREDICT` in `src/config.py` defaults to the indices
 of the 22:
 
 ```python
