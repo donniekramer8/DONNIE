@@ -1,0 +1,23 @@
+# Model checkpoints — large
+checkpoints/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Synology NAS / Windows artifacts
+@eaDir/
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# experiments/: local runs and outputs, not tracked
+experiments/
+
+# Checkpoints anywhere
+*.pth
+
+# Notebooks marked for deletion
+*_bad_delete.ipynb

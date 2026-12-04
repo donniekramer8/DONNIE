@@ -1,0 +1,17 @@
+# StarDist on GPU (tested on RTX 3090 Ti, driver 580). TensorFlow 2.15 pulls its own CUDA 12 / cuDNN
+# from pip via [and-cuda], so no conda cudatoolkit is needed.
+#   mamba env create -f stardist_gpu_env.yml
+#   mamba activate stardist_gpu
+name: stardist_gpu
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - tensorflow[and-cuda]==2.15.1
+      - numpy<2
+      - stardist==0.9.1
+      - tifffile
+      - imagecodecs
+      - setuptools<81  # stardist 0.9.1 still imports pkg_resources
